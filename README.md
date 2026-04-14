@@ -12,7 +12,7 @@ Users can upload files through a web portal, which are securely stored in an S3 
 
 \## 🏗️ Architecture
 
-!\[Architecture](architecture-diagram.png)
+!\[Architecture](Diagram.png)
 
 
 
